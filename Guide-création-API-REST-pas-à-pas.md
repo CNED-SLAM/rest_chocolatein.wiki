@@ -233,7 +233,8 @@ RewriteRule ^([a-zA-Z0-9_]+)$ src/index.php?table=$1 [B,L]
 RewriteCond %{REQUEST_METHOD} =DELETE
 RewriteRule ^([a-zA-Z0-9_]+)/({.*})$ src/index.php?table=$1&champs=$2 [B,L]code></pre>
 L'attente est cette fois en DELETE. Dans une API REST, la méthode DELETE est classiquement utilisée pour une demande de type 'delete'. <br>
-Il est attendu soit juste un nom de table (pour une suppression de tout le contenu de la table ou pour le traitement d'une demande particulière) soit aussi une liste de champs. Pourquoi les champs sont dans l'URL en clair et pas dans le body ? Parce qu'avec la méthode DELETE, on n'arrive pas à récupérer le contenu du body. <br>
+Il est attendu soit juste un nom de table (pour une suppression de tout le contenu de la table ou pour le traitement d'une demande particulière) soit aussi une liste de champs. <br>
+Les champs peuvent être dans l'URL ou dans le body. La possibilité de les mettre dans l'URL vient du fait que certains langages ne proposent pas l'envoi de données dans le body, pour la méthode DELETE. <br>
 <strong>Exemple :</strong> <br>
 Si l'URL suivante est soumise en PUT : <br>
 <code>http://localhost/rest_chocolatein/produit/{"idgamme":"confiseries"}</code> <br>
