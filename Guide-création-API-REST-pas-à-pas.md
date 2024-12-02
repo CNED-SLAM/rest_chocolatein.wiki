@@ -214,7 +214,7 @@ Insérer ensuite ces 4 lignes :
 <pre><code>RewriteCond %{REQUEST_METHOD} =PUT
 RewriteRule ^([a-zA-Z0-9_]+)$ src/index.php?table=$1 [B,L]
 RewriteCond %{REQUEST_METHOD} =PUT
-RewriteRule ^([a-zA-Z0-9_]+)/([a-zA-Z0-9]+)$ src/index.php?table=$1&id=$2 [B,L]code></pre>
+RewriteRule ^([a-zA-Z0-9_]+)/([a-zA-Z0-9]+)$ src/index.php?table=$1&id=$2 [B,L]</code></pre>
 L'attente est cette fois en PUT. Dans une API REST, la méthode PUT est classiquement utilisée pour une demande de type 'update'. <br>
 2 routes sont proposées : soit juste avec un nom de table, soit aussi avec l'id (au format alphanumérique) représentant normalement l'id de la ligne à modifier, dans la table. <br>
 Comme pour l'insertion, les champs seront envoyés dans le body. <br>
@@ -231,7 +231,7 @@ Insérer enfin ces 4 lignes :
 <pre><code>RewriteCond %{REQUEST_METHOD} =DELETE
 RewriteRule ^([a-zA-Z0-9_]+)$ src/index.php?table=$1 [B,L]
 RewriteCond %{REQUEST_METHOD} =DELETE
-RewriteRule ^([a-zA-Z0-9_]+)/({.*})$ src/index.php?table=$1&champs=$2 [B,L]code></pre>
+RewriteRule ^([a-zA-Z0-9_]+)/({.*})$ src/index.php?table=$1&champs=$2 [B,L]</code></pre>
 L'attente est cette fois en DELETE. Dans une API REST, la méthode DELETE est classiquement utilisée pour une demande de type 'delete'. <br>
 Il est attendu soit juste un nom de table (pour une suppression de tout le contenu de la table ou pour le traitement d'une demande particulière) soit aussi une liste de champs. <br>
 Les champs peuvent être dans l'URL ou dans le body. La possibilité de les mettre dans l'URL vient du fait que certains langages ne proposent pas l'envoi de données dans le body, pour la méthode DELETE. <br>
