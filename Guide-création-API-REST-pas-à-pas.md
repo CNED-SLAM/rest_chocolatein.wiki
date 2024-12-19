@@ -14,7 +14,7 @@ Il est nécessaire d'avoir un serveur Apache, un interpréteur PHP et le sgbdr M
 
 <h2>Postman</h2>
 Ce logiciel est idéal pour tester les API REST. Il sera utilisé à la fin de ce guide. Pour savoir comment l'installer et l'utiliser, consulter l'article suivant :  <br>
-<a href="https://github.com/CNED-SLAM/rest_mediatekdocuments/wiki/Utiliser-Postman-pour-tester-une-API">https://github.com/CNED-SLAM/rest_mediatekdocuments/wiki/Utiliser-Postman-pour-tester-une-API</a>
+<a href="https://github.com/CNED-SLAM/rest_chocolatein/wiki/Utiliser-Postman-pour-tester-une-API">https://github.com/CNED-SLAM/rest_chocolatein/wiki/Utiliser-Postman-pour-tester-une-API</a>
 
 <h2>BDD de test</h2>
 Pour l'exemple, cette API va exploiter la bdd chocolatein. Voici le mode opératoire pour la créer :
